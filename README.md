@@ -6,7 +6,7 @@ CS Undergrad @ SLIET Longowal | Python · AI/ML | 59 Certs & counting 🚀
 
 ### About Me
 
-- 🎓 B.Tech Computer Science — SLIET Longowal *(Semester 2)*
+- 🎓 B.Tech Computer Science — SLIET Longowal *(Semester 4)*
 - 🤖 Passionate about AI/ML and building real-world products
 - 📚 Currently working toward **Microsoft AI/ML Professional Certificate**
 - 🧠 Exploring the full AI landscape — not just ML
