@@ -1,6 +1,6 @@
 # Hi, I'm Parth Jindal 👋
 
-CS Undergrad @ SLIET Longowal | Python · AI/ML | 29 Certs & counting 🚀
+CS Undergrad @ SLIET Longowal | Python · AI/ML | 59 Certs & counting 🚀
 
 ---
 
